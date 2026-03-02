@@ -1,0 +1,16 @@
+[Unit]
+Description=PDF Analyser FastAPI Backend
+After=network.target
+
+[Service]
+Type=simple
+User=ec2-user
+WorkingDirectory=/opt/pdf-analyser/062-multimodal-LC1-backend
+EnvironmentFile=/opt/pdf-analyser/062-multimodal-LC1-backend/.env
+Environment=PATH=/home/ec2-user/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/bash -lc 'poetry run uvicorn main:app --host 127.0.0.1 --port 8000'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

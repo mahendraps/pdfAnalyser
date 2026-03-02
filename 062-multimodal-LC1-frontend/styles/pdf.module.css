@@ -1,0 +1,130 @@
+.pdfInput {
+    padding: 8px;
+    border: 1px solid #ccc;
+    width: calc(100% - 10px);
+    height: 30px;
+    margin: 0 10px 0px 10px;
+    border-radius: 4px;
+}
+
+.readonlyContainer {
+    opacity: 0.65;
+}
+
+.readonlyInput {
+    background: #efefef;
+    color: #666;
+    border-color: #d0d0d0;
+}
+
+.pdfRow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 10px 10px 0px 10px;
+    padding: 5px;
+}
+
+.deleteBtn {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.deleteBtn:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.deleteBtn:hover {
+    color: red;
+}
+
+/* Container for PDF row and Q&A section */
+.pdfContainer {
+    margin-bottom: 10px;
+}
+
+/* Button to toggle Q&A section */
+.askBtn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.askBtn:disabled {
+    background: #9aa0a6;
+    cursor: not-allowed;
+}
+
+.askBtn:hover {
+    background: #45a049;
+}
+
+/* Q&A Section container */
+.qaSection {
+    margin: 10px 10px 0 10px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Form layout */
+.qaForm {
+    display: flex;
+    gap: 10px;
+}
+
+/* Question input field */
+.qaInput {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Submit button */
+.qaSubmitBtn {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.qaSubmitBtn:hover {
+    background: #1976D2;
+}
+
+.qaSubmitBtn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Loading indicator */
+.loading {
+    margin-top: 10px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Answer section */
+.answerSection {
+    margin-top: 15px;
+    padding: 10px;
+    background: white;
+    border-radius: 4px;
+    border-left: 3px solid #4CAF50;
+}
+
+.answerText {
+    margin-top: 5px;
+    line-height: 1.6;
+}

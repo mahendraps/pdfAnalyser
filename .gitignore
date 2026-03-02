@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# PDF files (to avoid committing large binary files)
+*.pdf
+*.docx
+
+# EC2 and deployment files
+ec2-tunnel.config.json
+.tunnel-state/
+manage-ec2-*.ps1
+detect-ip-change.ps1
+pdfAnalyserRSA_keyPair.pem
+
+# Sensitive configuration
+.env*
+config.py
+*.key
+*.crt
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Next.js
+.next/
+out/
+
+# FastAPI
+alembic/versions/*.py
